@@ -16,7 +16,7 @@ Sandbox2D::~Sandbox2D()
 
 void Sandbox2D::OnAttach() 
 {
-    m_Texture = Shunya::Texture2D::Create("assets/textures/cp.png");
+    //m_Texture = Shunya::Texture2D::Create("assets/textures/cp.png");
 
     
 }
